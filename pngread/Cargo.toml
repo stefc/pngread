@@ -1,0 +1,13 @@
+[package]
+name = "pngread"
+version = "0.1.0"
+edition = "2021"
+description = "Simple read-only PNG decoder library using std and fdeflate"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/stefc/pngread"
+keywords = ["png", "image", "decoder", "graphics"]
+categories = ["multimedia::images", "parser-implementations"]
+
+[dependencies]
+fdeflate = "0.3"
